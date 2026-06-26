@@ -1,0 +1,52 @@
+{
+  "image_features": [
+    "edge_density",
+    "bg_white_pct",
+    "bg_neutral_pct",
+    "n_clusters_sig",
+    "color_entropy",
+    "largest_cluster_pct",
+    "clutter_score",
+    "image_count",
+    "quality_quantity",
+    "clean_sharp",
+    "color_balance"
+  ],
+  "price_features": [
+    "sd_price",
+    "sd_list_price",
+    "price_discount_pct"
+  ],
+  "review_features": [
+    "sd_rating_pct_5",
+    "sd_rating_pct_1",
+    "review_polarization",
+    "sd_number_bought_past_month"
+  ],
+  "flag_features": [
+    "sd_is_prime_exclusive",
+    "sd_is_frequently_returned"
+  ],
+  "all_features": [
+    "edge_density",
+    "bg_white_pct",
+    "bg_neutral_pct",
+    "n_clusters_sig",
+    "color_entropy",
+    "largest_cluster_pct",
+    "clutter_score",
+    "image_count",
+    "quality_quantity",
+    "clean_sharp",
+    "color_balance",
+    "sd_price",
+    "sd_list_price",
+    "price_discount_pct",
+    "sd_rating_pct_5",
+    "sd_rating_pct_1",
+    "review_polarization",
+    "sd_number_bought_past_month",
+    "sd_is_prime_exclusive",
+    "sd_is_frequently_returned"
+  ]
+}

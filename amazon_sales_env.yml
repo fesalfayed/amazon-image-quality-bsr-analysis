@@ -1,0 +1,46 @@
+name: amazon_sales_analysis
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  # Core Python
+  - python=3.11
+
+  # Data manipulation
+  - pandas=2.1.4
+  - numpy=1.26.2
+  - scipy=1.11.4
+
+  # Visualization
+  - matplotlib=3.8.2
+  - seaborn=0.13.0
+  - plotly=5.18.0
+
+  # Jupyter
+  - jupyter=1.0.0
+  - jupyterlab=4.0.9
+  - ipykernel
+
+  # Machine Learning
+  - scikit-learn=1.3.2
+  - xgboost=2.0.3
+  - joblib
+
+  # Model Interpretability
+  - shap
+
+  # Image Processing
+  - opencv=4.8.1
+  - pillow=10.1.0
+
+  # Deployment (FastAPI + Streamlit)
+  - fastapi
+  - uvicorn
+  - pydantic
+  - streamlit
+  - requests
+
+  # Utilities
+  - pip
+  - pip:
+    - ipywidgets>=8.1.1

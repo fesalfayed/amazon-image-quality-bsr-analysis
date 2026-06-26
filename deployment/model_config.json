@@ -1,0 +1,21 @@
+{
+  "features": [
+    "image_count",
+    "clutter_score",
+    "edge_density",
+    "bg_white_pct",
+    "color_entropy",
+    "sd_price",
+    "sd_rating_pct_5"
+  ],
+  "model_type": "XGBRegressor",
+  "target_transform": "log1p",
+  "n_features": 7,
+  "performance": {
+    "test_r2": 0.1436099329999545,
+    "test_rmse": 1.8402681526705784,
+    "test_mae_log": 1.4663861121555755,
+    "test_mae_original": 2305.059599108247,
+    "median_ape": 85.53017041357418
+  }
+}

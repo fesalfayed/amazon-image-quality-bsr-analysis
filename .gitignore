@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# IDE
+.vscode/
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project-specific
+anaconda_projects/
+CONTEXT_MAP.md
+docs/
+*.html
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Internal Analysis & Planning (Do Not Commit)
+CLAUDE.md
+ALIGNMENT_ASSESSMENT.md
+PROFESSOR_METHODOLOGY_ANALYSIS.md
+GITHUB_PUBLICATION_PLAN.md
+docs/EXECUTIVE_SUMMARY.md
+Executive_Summary.md
+Presentation_Deck.md
+submission*.txt
+submission*.rtf
+*.rtf
+
+# MCP Configuration (contains sensitive tokens)
+.vscode/mcp.json
+
+# Data files (uncomment if you don't want to track data)
+# data/raw/
+# data/processed/

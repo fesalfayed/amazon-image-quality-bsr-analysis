@@ -1,0 +1,22 @@
+name: amazon_deployment
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - jupyterlab
+  - scikit-learn
+  - pandas
+  - numpy
+  - joblib
+  - fastapi
+  - uvicorn
+  - pydantic
+  - streamlit
+  - requests
+  - shap
+  - xgboost
+  - matplotlib
+  - seaborn
+  - plotly
+  - ipykernel
